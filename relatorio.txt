@@ -1,0 +1,22 @@
+RELATORIO DE COMPLEXIDADE COMPUTANCIOAL (BIG-O)
+Disciplina: Estrutura de Dados
+Projeto: Sistema de Controle De Estoque e Venda
+
+
+
+    Esse relatório justifica as escolhas dos algoritmos de busca e ordenação utilizados no sistema, analisando sua complexidade computacional
+
+ 1. BUSCA POR CODIGO (VETOR ORDENADO)
+- Algoritmo: Busca Binária.
+- Complexidade: O(log n) no pior caso.
+- Justificativa: Como a operações exigem que o vetor de codigos seja mantido estritamente ordenado, a busca binária é a escolha ideal. Ela divide o espaço de busca pela metade a cada iteraçao, reduzindo drasticamente o número de comparaçoes necessárias para encontrar um produto em estoques grandes.
+
+ 2. INSERÇÃO E MANUTENÇÃO DA ORDEM
+- Algoritmo:Inserção Direta Mantendo a Ordem (Análogo ao Insertion Sort).
+- Complexidade: O(n) no pior caso.
+- Justificativa: Para garantir que a Busca Binária funcione, cada novo produto cadastrado é inserido diretamente na sua posição correta, deslocando os elementos subsequentes. Embora o deslocamento seja O(n), isso garante que o vetor esteja sempre pronto para buscas ultra rápidas de O(log n)
+
+ 3. BUSCA POR NOME (VETOR NÃO ORDENADO)
+- Algoritmo: Busca Linear (Sequencial).
+- Complexidade: O(n) no pior caso.
+- Justificativa: Os produtos estão estruturados de forma não ordenada em relação aos seus nomes. Portanto, para encontrar um produto por nome ou filtrar por categoria, o sistema precisa obrigatoriamente percorrer o vetor do início ao fim, realizando uma verificação elemento por elemento

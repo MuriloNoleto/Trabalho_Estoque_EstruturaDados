@@ -1,0 +1,16 @@
+[
+    {
+        "codigo": 20,
+        "nome": "Arroz",
+        "categoria": "Alimentos",
+        "preco": 5.5,
+        "quantidade": 7
+    },
+    {
+        "codigo": 10,
+        "nome": "Feijao",
+        "categoria": "Alimento",
+        "preco": 8.0,
+        "quantidade": 5
+    }
+]
